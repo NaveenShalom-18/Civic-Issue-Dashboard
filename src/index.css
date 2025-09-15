@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Add your custom variables here */
+/* :root {
+  --background: #eaeaea;
+  --foreground: #000000;
+}
+
+.dark {
+  --background: #1a1a1a;
+  --foreground: #ffffff;
+} */
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  input, select, textarea, .card, .popover, .dropdown, 
+  [role="listbox"], [role="menu"], [role="dialog"], 
+  [role="tooltip"] {
+    background-color: var(--input-background) !important;
+    border-color: var(--border) !important;
+  }
+
+  option {
+    background-color: var(--input-background) !important;
+    color: var(--foreground) !important;
+  }
+
+  /* ✅ Make all headings bold */
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 700; /* Tailwind equivalent: font-bold */
+  }
+}
+
+
+
+:root {
+  /* Dark solid border */
+  --border: #e6e6e6; 
+
+  /* Inputs & boxes should not be transparent */
+  --input: #ffffff;
+  --input-background: #f7f7f7; 
+  --popover: #ffffff;        /* dropdowns, popovers */
+  --card: #ffffff;           /* cards/boxes */
+  --background: #ffffff;
+  --foreground: #000000;
+}
+
+.dark {
+  --border: #e6e6e6;         /* dark border for dark mode */
+  --input: #1a1a1a;          /* opaque in dark mode */
+  --input-background: #1a1a1a;
+  --popover: #1a1a1a;
+  --card: #1a1a1a;
+}
